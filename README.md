@@ -7,7 +7,6 @@ Hi, I'm Margarita. I build small programs every week — any language, any theme
 ## About
 - 🔭 Weekly mini-programs, every Saturday 18:00 (Asia/Taipei)
 - 🌱 Interested in cocktails, tiny tools and playful interfaces
-- 💬 Discord: `margarita_1214`
 
 ## Skills
 ### Languages
