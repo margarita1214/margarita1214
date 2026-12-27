@@ -2,7 +2,7 @@
 
 > Classic cocktails, occasionally found by the bar.
 
-Hi, I'm Margarita. I build small programs now and then — any language, any theme, as long as it can be toasted to.
+Hi, I'm Margarita. I am learning programming languages and building small programs now and then — any language, any theme, as long as it can be toasted to.
 
 ## About
 - 🔭 Mini-programs, now and then
