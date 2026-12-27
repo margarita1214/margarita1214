@@ -2,10 +2,10 @@
 
 > Classic cocktails, occasionally found by the bar.
 
-Hi, I'm Margarita. I build small programs every week — any language, any theme, as long as it can be toasted to.
+Hi, I'm Margarita. I build small programs now and then — any language, any theme, as long as it can be toasted to.
 
 ## About
-- 🔭 Weekly mini-programs, every Saturday 18:00 (Asia/Taipei)
+- 🔭 Mini-programs, now and then
 - 🌱 Interested in cocktails, tiny tools and playful interfaces
 
 ## Skills
